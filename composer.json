@@ -1,0 +1,35 @@
+{
+    "name": "smartcitystack/plugin-parking-bahnpark",
+    "description": "DB BahnPark parking data source for SmartCityStack.",
+    "type": "library",
+    "keywords": ["smartcitystack", "parking", "bahnpark", "laravel"],
+    "homepage": "https://github.com/SmartCityStack/plugin-parking-bahnpark",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "TaskForce Space",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/SmartCityStack/plugin-parking-bahnpark/issues",
+        "source": "https://github.com/SmartCityStack/plugin-parking-bahnpark"
+    },
+    "require": {
+        "php": "^8.5",
+        "illuminate/http": "^13.0",
+        "illuminate/support": "^13.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "SmartCityStack\\ParkingBahnpark\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "SmartCityStack\\ParkingBahnpark\\BahnparkServiceProvider"
+            ]
+        }
+    }
+}
