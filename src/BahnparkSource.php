@@ -70,6 +70,9 @@ class BahnparkSource implements ParkingSource
         }
 
         $total = $latest['total'] ?? null;
+        if (is_string($total)) {
+            $total = filter_var($total, FILTER_VALIDATE_INT, FILTER_NULL_ON_FAILURE) ?? $total;
+        }
         if (is_int($total) && $total >= 0) {
             $maximum = $maximum === null ? $total : min($maximum, $total);
         }
